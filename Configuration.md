@@ -2,12 +2,16 @@
 
 기본 프로필 사진을 제공하려면 Amazon S3 버킷의 `common/profile` 디렉터리에 `picture.png` 파일을 업로드해야 합니다. 해당 설정을 변경하고 싶다면 [Profile](https://github.com/Devgather/TIARY/blob/main/src/main/java/me/tiary/domain/Profile.java) 클래스의 `BASIC_PICTURE` 값을 수정하세요.
 
+<br/>
+
 # 데이터베이스
 
 development 프로파일이나 production 프로파일을 이용하려면 데이터베이스를 먼저 생성해야 합니다. 데이터베이스 생성에 필요한 파일은 [src/main/resources/database](https://github.com/Devgather/TIARY/tree/main/src/main/resources/database)에서 확인할 수 있습니다.
 
 > [!IMPORTANT]
 > TIARY는 MySQL 데이터베이스에 최적화되어 있습니다. 다른 데이터베이스를 사용하려면 테이블 구조, 데이터베이스 드라이버, [application-development.yml](https://github.com/Devgather/TIARY/blob/main/src/main/resources/application-development.yml) 파일, [application-production.yml](https://github.com/Devgather/TIARY/blob/main/src/main/resources/application-production.yml) 파일을 수정해야 합니다.
+
+<br/>
 
 # 환경 변수
 
@@ -72,6 +76,8 @@ CORS 정책을 설정하기 위해 다음과 같은 환경 변수를 설정해 �
 | 환경 변수 | 기본값 | 설명 |
 | - | - | - |
 | SECURITY_CORS_ALLOWED_ORIGINS | http://localhost:8080 | CORS 허용 URL |
+
+<br/>
 
 # CI/CD
 

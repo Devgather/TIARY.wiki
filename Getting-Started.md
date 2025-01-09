@@ -1,6 +1,6 @@
 # 실행 방법
 
-애플리케이션이 정상적으로 동작하려면 추가적인 설정이 필요하며, 관련 내용은 Configuration 문서를 참고하세요. 다음 명령어를 실행하면 설정된 프로파일에 따라 애플리케이션이 실행됩니다:
+애플리케이션이 정상적으로 동작하려면 추가적인 설정이 필요하며, 관련 내용은 [Configuration](https://github.com/Devgather/TIARY/wiki/Configuration) 문서를 참고하세요. 다음 명령어를 실행하면 설정된 프로파일에 따라 애플리케이션이 실행됩니다:
 
 ``` sh
 ./gradlew bootRun --args='--spring.profiles.active=<profile>'

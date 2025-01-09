@@ -26,6 +26,8 @@
 | development | MySQL | 개발 환경 프로파일 |
 | production | MySQL | 프로덕션 환경 프로파일 |
 
+<br/>
+
 # 빌드
 
 다음 명령어를 실행하면 jar 파일이 빌드 되며, 결과물은 `build/libs` 디렉터리에 생성됩니다:

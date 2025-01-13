@@ -9,7 +9,7 @@
 # ER 다이어그램
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/448817b3-130c-4e40-a59c-780d48871e04"/>
+    <img src="https://github.com/user-attachments/assets/a57967ee-a533-4baa-9a67-04798bbaae53"/>
 </div>
 
 <br/>

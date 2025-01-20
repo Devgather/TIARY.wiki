@@ -40,6 +40,15 @@ development 프로파일이나 production 프로파일을 이용하는 경우, �
 | SPRING_DATASOURCE_USERNAME | 데이터베이스 사용자명 |
 | SPRING_DATASOURCE_PASSWORD | 데이터베이스 비밀번호 |
 
+## Redis
+
+Redis를 활용한 캐싱 기능을 사용하려면 다음과 같은 환경 변수를 설정해 주어야 합니다.
+
+| 환경 변수 | 기본값 | 설명 |
+| - | - | - |
+| REDIS_HOST | localhost | Redis 호스트 |
+| REDIS_PORT | 6379 | Redis 포트 |
+
 ## JSON Web Token
 
 JWT를 이용하여 인증과 인가가 이루어지기 때문에, 서명을 위해 다음과 같은 환경 변수를 설정해 주어야 합니다.

@@ -9,6 +9,7 @@
   - [환경 변수](https://github.com/Devgather/TIARY/wiki/Configuration#환경-변수)
     - [Amazon Web Services](https://github.com/Devgather/TIARY/wiki/Configuration#amazon-web-services-1)
     - [데이터베이스](https://github.com/Devgather/TIARY/wiki/Configuration#데이터베이스-1)
+    - [Redis](https://github.com/Devgather/TIARY/wiki/Configuration#redis)
     - [JSON Web Token](https://github.com/Devgather/TIARY/wiki/Configuration#json-web-token)
     - [메일](https://github.com/Devgather/TIARY/wiki/Configuration#메일)
     - [OAuth](https://github.com/Devgather/TIARY/wiki/Configuration#oauth)

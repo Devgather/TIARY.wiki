@@ -13,6 +13,15 @@ development 프로파일이나 production 프로파일을 이용하려면 데이
 
 <br/>
 
+# Redis
+
+development 프로파일이나 production 프로파일에서 캐싱 기능을 사용하려면 Redis를 별도로 구축해야 합니다.
+
+> [!TIP]
+> local 프로파일을 사용하는 경우 [Embedded Redis](https://github.com/codemonstur/embedded-redis)가 자동으로 실행됩니다. 만약 실행 중 SSL/TLS 오류가 발생한다면 [OpenSSL](https://www.openssl.org/)를 별도로 설치해야 합니다.
+
+<br/>
+
 # 환경 변수
 
 애플리케이션이 원활하게 동작하려면 아래에 명시된 환경 변수를 설정해 주어야 합니다.

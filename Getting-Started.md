@@ -22,9 +22,9 @@
 
 | 프로파일 | 데이터베이스 | 특징 |
 | - | - | - |
-| local | H2 (in-memory) | 로컬 환경 프로파일, 데이터베이스 자동 초기화, SQL 출력 활성화 |
-| development | MySQL | 개발 환경 프로파일 |
-| production | MySQL | 프로덕션 환경 프로파일 |
+| local | H2 (in-memory), Redis (embedded) | 로컬 환경 프로파일, 데이터베이스 자동 초기화, SQL 출력 활성화 |
+| development | MySQL, Redis | 개발 환경 프로파일 |
+| production | MySQL, Redis | 프로덕션 환경 프로파일 |
 
 <br/>
 

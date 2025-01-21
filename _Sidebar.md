@@ -26,3 +26,8 @@
     - [개발 환경](https://github.com/Devgather/TIARY/wiki/System-Design#개발-환경)
     - [프로덕션 환경](https://github.com/Devgather/TIARY/wiki/System-Design#프로덕션-환경)
   - [와이어프레임](https://github.com/Devgather/TIARY/wiki/System-Design#와이어프레임)
+- [Others](https://github.com/Devgather/TIARY/wiki/Others)
+  - [성능 최적화](https://github.com/Devgather/TIARY/wiki/Others#성능-최적화)
+    - [실험 조건](https://github.com/Devgather/TIARY/wiki/Others#실험-조건)
+    - [생성 일자 인덱스 적용](https://github.com/Devgather/TIARY/wiki/Others#생성-일자-인덱스-적용)
+    - [캐싱 도입](https://github.com/Devgather/TIARY/wiki/Others#캐싱-도입)
